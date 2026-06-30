@@ -1,4 +1,3 @@
-<img width="1500" height="750" alt="ranking_lambda_u26" src="https://github.com/user-attachments/assets/c14b3a8d-f9a3-462c-a285-dfe7da37d702" />
 # AFCON 2023 — Stochastic Tactical Scouting Report
 
 > **Absorbing Markov Chains + Poisson Processes**  
